@@ -1,14 +1,14 @@
 {
  "categorias": 38,
- "vistos": 103,
+ "vistos": 83,
  "descartados": {
   "ya_enviado": 2,
-  "muchas_ofertas": 73,
+  "muchas_ofertas": 59,
   "poca_plata": 11,
   "prohibida": 0,
-  "no_programacion": 9,
-  "otro_idioma": 7
+  "no_programacion": 8,
+  "otro_idioma": 1
  },
- "pasaron": 1,
- "hora": "2026-12-24 21:27 UTC"
+ "pasaron": 2,
+ "hora": "2026-12-25 01:43 UTC"
 }
